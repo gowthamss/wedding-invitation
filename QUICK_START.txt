@@ -1,0 +1,222 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║               REACT WEDDING INVITATION - QUICK START GUIDE                     ║
+║                                                                                 ║
+║                    Converted from Vanilla HTML to React                        ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+📦 PROJECT OVERVIEW
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Complete React conversion of your wedding invitation website
+✅ All original features, animations, and styling preserved
+✅ 12 modular React components for easy customization
+✅ Modern build tooling with Vite for fast development
+✅ Production-ready code ready for deployment
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 GET STARTED IN 3 STEPS
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Install Dependencies (Run once, takes ~1 minute)
+───────────────────────────────────────────────────────────
+  Command: npm install
+
+  What it does:
+  • Downloads React and Vite from npm
+  • Installs all dependencies
+  • Creates node_modules folder
+
+STEP 2: Start Development Server (Run every time you code)
+──────────────────────────────────────────────────────────
+  Command: npm run dev
+
+  What it does:
+  • Starts local server at http://localhost:3000
+  • Opens browser automatically
+  • Watches files for changes
+  • Auto-reloads on save (Hot Reload)
+
+STEP 3: Make Changes & See Results
+──────────────────────────────────
+  • Edit any file in src/ folder
+  • Save (Ctrl+S)
+  • Changes appear instantly in browser
+  • No need to restart server
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📁 PROJECT STRUCTURE
+═══════════════════════════════════════════════════════════════════════════════
+
+wedding-invitation/
+├── src/
+│   ├── components/              ← React components
+│   │   ├── CloudDoors.jsx       (Animated door intro)
+│   │   ├── Hero.jsx             (Main title section)
+│   │   ├── CoupleSection.jsx    (Groom & bride info)
+│   │   ├── CountdownSection.jsx (Real-time countdown)
+│   │   ├── EventsSection.jsx    (Flip cards)
+│   │   ├── MapSection.jsx       (Venue maps)
+│   │   └── ... (other components)
+│   │
+│   ├── hooks/
+│   │   └── useScrollReveal.js   (Scroll animation hook)
+│   │
+│   ├── App.jsx                  ← Main component
+│   ├── main.jsx                 ← React entry
+│   └── index.css                ← All styles
+│
+├── index.html                   ← HTML entry
+├── package.json                 ← Dependencies
+├── vite.config.js               ← Build config
+└── README.md                    ← Full documentation
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ ALL YOUR FEATURES PRESERVED
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Cloud door 3D animation
+✅ Particle system with floating crescents & stars
+✅ Intro overlay with couple names
+✅ Hero section with emblem & scroll arrow
+✅ Couple information cards
+✅ Real-time countdown timer
+✅ Flip cards for events with images
+✅ OpenStreetMap venue location embeds
+✅ Responsive design for all devices
+✅ All animations & transitions
+✅ Green + Gold color scheme
+✅ Islamic aesthetic throughout
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚡ COMMON COMMANDS
+═══════════════════════════════════════════════════════════════════════════════
+
+Development:
+  npm run dev              Start development server
+  npm run dev --port 3001 Start on different port (if 3000 busy)
+
+Production:
+  npm run build           Build optimized version
+  npm run preview         Preview production build locally
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 HOW TO CUSTOMIZE
+═══════════════════════════════════════════════════════════════════════════════
+
+Change Couple Names:
+  → Edit: src/components/CoupleSection.jsx
+  → Find: const COUPLE_DATA = [
+  → Update names & qualifications
+
+Change Event Dates:
+  → Edit: src/components/CountdownSection.jsx
+  → Find: const target = new Date(...)
+  → Change to your wedding date
+
+Change Colors:
+  → Edit: src/index.css
+  → Find: :root { ... }
+  → Update CSS variables (--green-deep, --gold-bright, etc.)
+
+Update Venues:
+  → Edit: src/components/MapSection.jsx
+  → Find: const VENUES = [
+  → Update venue names and addresses
+
+Add Your Photos:
+  → Edit: src/components/EventsSection.jsx
+  → Find: image: 'https://...'
+  → Replace with your image URLs from Unsplash, Pexels, etc.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔧 REQUIREMENTS
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Node.js 16+ (Download from https://nodejs.org)
+✅ npm (Comes with Node.js)
+✅ Code editor (VS Code recommended)
+✅ Modern browser (Chrome, Firefox, Safari, Edge)
+
+Verify installation:
+  node --version    (Should show v16.0.0 or higher)
+  npm --version     (Should show 7.0.0 or higher)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION
+═══════════════════════════════════════════════════════════════════════════════
+
+👉 START HERE:
+  • QUICK_START.txt (this file) - 30-second overview
+  • SETUP_GUIDE.md - Step-by-step setup instructions
+  • README.md - Complete project documentation
+  • PROJECT_SUMMARY.md - Conversion details & features
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🐛 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Problem: npm install fails
+Solution:
+  rm -rf node_modules package-lock.json
+  npm install
+
+Problem: Port 3000 already in use
+Solution:
+  npm run dev -- --port 3001
+
+Problem: Changes not showing in browser
+Solution:
+  Hard refresh: Ctrl+Shift+R (Windows/Linux)
+  Or: Cmd+Shift+R (Mac)
+
+Problem: Build fails
+Solution:
+  Check Node version: node --version
+  Should be v16+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 DEPLOYMENT (When Ready)
+═══════════════════════════════════════════════════════════════════════════════
+
+Option 1: Vercel (Easiest)
+  npm i -g vercel
+  vercel
+  # Follow prompts
+
+Option 2: Netlify
+  npm i -g netlify-cli
+  npm run build
+  netlify deploy --prod --dir=dist
+
+Option 3: Traditional Hosting
+  npm run build
+  Upload dist/ folder via FTP/SSH
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ YOU'RE READY!
+═══════════════════════════════════════════════════════════════════════════════
+
+Next Steps:
+  1. npm install
+  2. npm run dev
+  3. Browser opens at http://localhost:3000
+  4. Click anywhere to see the animation
+  5. Scroll and explore!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Questions? Check README.md or SETUP_GUIDE.md for more details.
+
+Happy coding! 🎉
+
+Last Updated: 2026-05-15
